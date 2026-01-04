@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "227365783413",
+    "project_id": "medimate-922ff",
+    "storage_bucket": "medimate-922ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227365783413:android:f4a32ab935dd996794f53c",
+        "android_client_info": {
+          "package_name": "com.example.medimate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKS2wh9SeoOMM7tqxHARmSza7n-2zu1rE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
